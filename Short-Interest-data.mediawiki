@@ -1,0 +1,6 @@
+Short interest data is available from 
+* starting point - http://regsho.finra.org/regsho-Index.html
+* sample link - http://regsho.finra.org/FNSQshvolYYYYMMDD.txt . For example, http://regsho.finra.org/FNSQshvol20171027.txt
+
+Use cases
+* Used in - http://www.shortvolume.com/ uses data from http://regsho.finra.org/regsho-Index.html for their charts.
