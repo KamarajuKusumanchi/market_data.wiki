@@ -4,3 +4,5 @@
 * [[News sources]]
 * [[Short Interest data]]
 * [[edgar]]
+
+* [[End of day pricing data]]
