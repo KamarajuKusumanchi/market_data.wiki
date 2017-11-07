@@ -1,0 +1,8 @@
+==== Yahoo Finance ====
+Check if these are any useful
+* https://github.com/cgoldberg/ystockquote
+* https://github.com/hongtaocai/ystockquote 
+
+hongtaocai forked the cgoldberg repository and added a test case to check for pep8 conformance. Check if there are any other differences besides this.
+
+==== Google Finance ====
