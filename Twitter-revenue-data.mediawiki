@@ -1,0 +1,11 @@
+Twitter revenue can be obtained from
+* https://investor.twitterinc.com/results.cfm -> click "Selected Company Metrics and Financials" -> pg 2 -> GAAP Revenue
+These values can be cross verified from https://ycharts.com/companies/TWTR/revenues , http://www.nasdaq.com/symbol/twtr/financials?query=income-statement&data=quarterly
+
+Comparison of different sources:
+* https://ycharts.com/companies/TWTR/revenues 
+** Advantages - contains historical data for past 20 quarters
+** Disadvantages - not refreshed quickly. For example, on 2017-10-26, Q3-2017 results are published on twitter website but not on ycharts.
+* http://www.nasdaq.com/symbol/twtr/financials?query=income-statement&data=quarterly
+** Advantages - contains many fields beside revenue
+** Disadvantages - contains data for last four quarters only
