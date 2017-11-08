@@ -1,0 +1,14 @@
+==== data source ====
+The most reliable source I could find for Costco revenue data is their quarterly filings. These can be accessed from their investor relations website.
+
+<ul><pre>
+http://phx.corporate-ir.net/phoenix.zhtml?c=83830&p=irol-irhome
+-> SEC Filings -> set the Groupings Filter to Quarterly Filings -> search
+
+Find the 10-Q of interest -> select the excel format -> open in excel
+-> go to the "Income Statement" tab -> Get the value from "Total Revenue" row
+</pre></ul>
+
+The data goes back all the way back to quarter ending on 1992-11-22.
+
+The excel file does not contain the units of revenue (ex:- millions or thousands). For this refer to the pdf.
