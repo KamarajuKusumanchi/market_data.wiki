@@ -1,0 +1,1 @@
+Shares outstanding data is available at <nowiki>https://ycharts.com/companies/<TICKER>/shares_outstanding</nowiki> . For example, https://ycharts.com/companies/COST/shares_outstanding
