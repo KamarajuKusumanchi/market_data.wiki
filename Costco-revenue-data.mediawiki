@@ -22,3 +22,6 @@ The revenue data in 10-Q s go all the way back to quarter ending on 1992-11-22.
 The procedure to access them is similar to the quarterly filings except that the Groupings Filter should now be set to Annual Filings and instead of 10-Q, we now select the 10-K of interest.
 
 Unlike 10-Q, the 10-K does not explicitly give the quarter end dates. It only gives the end of fiscal year (which corresponds to the fourth quarter end). For other quarters, the end dates have to be either deduced based on the length of the quarter or from the corresponding 10-Q.
+
+==== coverage in 10-K ====
+The revenue data in 10-K s go all the way back to fiscal year ending on 1993-08-29.
