@@ -1,5 +1,5 @@
 ==== Data source ====
-Costco revenue data can be obtained from their quarterly filings (10-Q) and annual reports (10-K). The firm files three 10-Q s and one 10-K in a given fiscal year and makes them available on their investor relations website. The 10-Q s contain the results for that quarter while the 10-K contains data for all the four quarters in a fiscal year. In each report, the results are compared with the corresponding period in the prior year.
+Costco revenue data can be obtained from their quarterly filings (10-Q) and annual reports (10-K). The firm files three 10-Q s and one 10-K in a given fiscal year and makes them available on their investor relations website. The 10-Q s contain results for that quarter while the 10-K contains results from all the four quarters of that fiscal year. In each report, the results are compared with the corresponding period in the prior year.
 
 ==== Quarterly filings ====
 The quarterly filings can be accessed from
@@ -7,7 +7,7 @@ The quarterly filings can be accessed from
 http://phx.corporate-ir.net/phoenix.zhtml?c=83830&p=irol-irhome
 -> SEC Filings -> set the Groupings Filter to Quarterly Filings -> search
 </pre></ul>
-in the either excel or the pdf format. Both formats have some advantages and disadvantages. The excel format is easier to "grep" while the pdf is more comprehensive. For example, the excel file does not mention the units of revenue (ex:- millions or thousands). For this one has to refer to the pdf.
+in either excel or pdf format. Each format has some advantages and disadvantages. The excel format is easier to "grep" while the pdf is more comprehensive. For example, the excel file does not mention the units of revenue (ex:- millions or thousands). For this one has to refer to the pdf.
 
 To get the revenue from the excel version
 <ul><pre>
@@ -19,4 +19,6 @@ Find the 10-Q of interest -> select the excel format -> open in excel
 The revenue data in 10-Q s go all the way back to quarter ending on 1992-11-22.
 
 ==== Annual filings ====
-The procedure to access them is similar to the quarterly filings except now set the Groupings Filter to Annual Filings and select the 10-K of interest.
+The procedure to access them is similar to the quarterly filings except that the Groupings Filter should now be set to Annual Filings and instead of 10-Q, we now select the 10-K of interest.
+
+Unlike 10-Q, the 10-K does not explicitly give the quarter end dates. It only gives the end of fiscal year (which corresponds to the fourth quarter end). For other quarters, the end dates have to be either deduced based on the length of the quarter or from the corresponding 10-Q.
