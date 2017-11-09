@@ -1,7 +1,7 @@
-==== data source ====
+==== Data source ====
 Costco revenue data can be obtained from their quarterly filings (10-Q) and annual reports (10-K). The firm files three 10-Q s and one 10-K in a given fiscal year and makes them available on their investor relations website. The 10-Q s contain the results for that quarter while the 10-K contains data for all the four quarters in a fiscal year. In each report, the results are compared with the corresponding period in the prior year.
 
-==== quarterly filings ====
+==== Quarterly filings ====
 The quarterly filings can be accessed from
 <ul><pre>
 http://phx.corporate-ir.net/phoenix.zhtml?c=83830&p=irol-irhome
@@ -15,11 +15,8 @@ Find the 10-Q of interest -> select the excel format -> open in excel
 -> go to the "Income Statement" tab -> Get the value from "Total Revenue" row
 </pre></ul>
 
-==== coverage in 10-Q ====
+==== Coverage in 10-Q ====
 The revenue data in 10-Q s go all the way back to quarter ending on 1992-11-22.
 
-==== annual filings ====
+==== Annual filings ====
 The procedure to access them is similar to the quarterly filings except now set the Groupings Filter to Annual Filings and select the 10-K of interest.
-
-
-
