@@ -7,7 +7,7 @@ The quarterly filings can be accessed from
 http://phx.corporate-ir.net/phoenix.zhtml?c=83830&p=irol-irhome
 -> SEC Filings -> set the Groupings Filter to Quarterly Filings -> search
 </pre></ul>
-in either excel or pdf format. Each format has some advantages and disadvantages. The excel format is easier to "grep" while the pdf is more comprehensive. For example, the excel file does not mention the units of revenue (ex:- millions or thousands). For this one has to refer to the pdf.
+in either excel or pdf format. Each format has some advantages and some disadvantages. The excel format is easier to "grep" while the pdf is more comprehensive. For example, the excel file does not mention the units of revenue (ex:- millions or thousands). For this one has to refer to the pdf.
 
 To get the revenue from the excel version
 <ul><pre>
