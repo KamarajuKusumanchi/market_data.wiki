@@ -13,3 +13,6 @@ Sample link to get EOD data from Google Finance:
 https://finance.google.com/finance/historical?q=AAPL&startdate=2017-11-01&enddate=2017-11-15&output=csv
 </ul>
 This will dump data in a csv file.
+
+Can we use this to get EOD data or is it just for real-time data?
+<ul>https://github.com/hongtaocai/googlefinance</ul>
