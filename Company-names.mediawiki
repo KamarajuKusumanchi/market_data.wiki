@@ -1,0 +1,4 @@
+Can we use any of the following to map tickers to company names?
+
+https://github.com/jimmayk/buttbanktrade/blob/master/htdocs/stock.sql
+https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
