@@ -21,3 +21,5 @@ link=line.get('href')
 query_string=urlparse(link).query
 id=parse_qs(query_string).get('id', None)[0]
 </pre></ul>
+
+Check if this is any useful - https://pythonspot.com/en/extract-links-from-webpage-beautifulsoup/
