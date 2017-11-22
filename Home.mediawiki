@@ -8,3 +8,5 @@
 * [[sp500 constituents]]
 * [[End of day pricing data]]
 * [[Shares outstanding]]
+
+* [[Company names]]
