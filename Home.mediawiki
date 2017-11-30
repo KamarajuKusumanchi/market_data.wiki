@@ -1,7 +1,8 @@
+* [[News sources]]
+
 * [[Revenue data]]
 * [[Universe]]
 
-* [[News sources]]
 * [[Short Interest data]]
 * [[edgar]]
 
