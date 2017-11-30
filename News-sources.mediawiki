@@ -1,7 +1,9 @@
 ==== morningstar.com ====
+Advantages:
+* The articles on morningstar.com are (1) free (2) does not require a login. Compare this to online.wsj.com where many of the articles are not free and require a subscription.
+
 * To read a news article on Master Card's earnings release, I did
  morningstar.com
  -> Search for MA in the "Quote" box
  -> Scroll down to the "News & Events MA" section on the right
  -> click on the article of interest.
-Unlike online.wsj.com, the articles on morningstar.com are free and does not require a login.
