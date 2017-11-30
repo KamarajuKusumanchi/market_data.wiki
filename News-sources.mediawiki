@@ -1,6 +1,18 @@
 ==== morningstar.com ====
 Advantages:
-* The articles on morningstar.com are (1) free (2) does not require a login. Compare this to online.wsj.com where many of the articles are not free and require a subscription.
+* The articles on morningstar.com are
+*# free
+*# does not require a login.
+Compare this to online.wsj.com where many of the articles are not free and require a subscription.
+
+* To read a news article on Verizon, I did
+ morningstar.com
+ -> Search for verizon in the "Quote" box
+ -> Scroll down to the "News & Events VZ" section on the right
+ -> click on the article of interest.
+
+Instead if the company's ticker is known, we can directly go to
+ https://www.morningstar.com/stocks/xnys/vz/quote.html
 
 * To read a news article on Master Card's earnings release, I did
  morningstar.com
