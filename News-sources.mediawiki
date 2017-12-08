@@ -19,3 +19,7 @@ Instead if the company's ticker is known, we can directly go to
  -> Search for MA in the "Quote" box
  -> Scroll down to the "News & Events MA" section on the right
  -> click on the article of interest.
+
+==== WSJ articles ====
+Works - http://www.cetusnews.com/business/Traders-Want-to-Know-What-Exchanges-Earn-From-Market-Data---.S1-nFmJUbz.html
+Does not work - https://www.wsj.com/articles/traders-want-to-know-what-exchanges-earn-from-market-data-1512592201
