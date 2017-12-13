@@ -1,3 +1,4 @@
 ==== Sample links ====
 * Earnings forecast of GE - http://www.nasdaq.com/symbol/ge/earnings-forecast <br>
-The page shows both yearly and quarterly earnings forecasts.
+The page shows both yearly and quarterly earnings forecasts.<br>
+For other companies, replace the symbol name accordingly.
