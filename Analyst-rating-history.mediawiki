@@ -1,1 +1,3 @@
-For Qualcomm - https://finance.yahoo.com/quote/qcom/analysts/ -> "Upgrades & Downgrades" section on the right pane.
+https://finance.yahoo.com/quote/<ticker>/analysts/ -> "Upgrades & Downgrades" section on the right pane.
+
+So for Qualcomm, https://finance.yahoo.com/quote/qcom/analysts/ -> "Upgrades & Downgrades" section on the right pane.
