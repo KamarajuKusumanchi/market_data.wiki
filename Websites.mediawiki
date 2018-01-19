@@ -1,2 +1,3 @@
 ==== Bloomberg ====
 * https://www.bloomberg.com/markets/earnings-calendar/us - Earnings calendar
+* https://www.bloomberg.com/quote/<ticker>:US - You can get "Bloomberg (BEst) P/E Ratio", "Bloomberg (BEst) PEG Ratio", "Bloomberg (BEst) EPS Curr Yr" from this page. Sample page for Qualcomm - https://www.bloomberg.com/quote/QCOM:US
