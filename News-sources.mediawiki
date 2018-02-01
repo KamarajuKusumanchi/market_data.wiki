@@ -24,3 +24,8 @@ Instead if the company's ticker is known, we can directly go to
 Free - http://www.cetusnews.com/business/Traders-Want-to-Know-What-Exchanges-Earn-From-Market-Data---.S1-nFmJUbz.html
 
 Not free - https://www.wsj.com/articles/traders-want-to-know-what-exchanges-earn-from-market-data-1512592201
+
+==== recode.net ====
+The quality of the articles is better compared to bloomberg. For example, compare
+
+https://www.recode.net/2018/1/31/16957212/ebay-adyen-paypal-payments-agreement and https://www.bloomberg.com/news/articles/2018-01-31/ebay-to-ditch-paypal-for-dutch-processor-adyen-lowering-costs
