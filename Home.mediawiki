@@ -15,3 +15,5 @@
 
 * [[Websites]]
 * [[Analyst rating history]]
+
+* [[notes]]
