@@ -1,0 +1,5 @@
+* Trailing twelve months earnings of AAPL
+https://ycharts.com/companies/AAPL/eps_ttm
+
+* Quarterly earnings of AAPL
+https://ycharts.com/companies/AAPL/eps
