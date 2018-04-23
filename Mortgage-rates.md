@@ -1,0 +1,1 @@
+* 30 Year mortgage rate history - https://ycharts.com/indicators/30_year_mortgage_rate
