@@ -1,1 +1,3 @@
-* 30 Year mortgage rate history - https://ycharts.com/indicators/30_year_mortgage_rate
+==== 30 Year mortgage rate history ====
+* https://ycharts.com/indicators/30_year_mortgage_rate
+* https://www.bankrate.com/mortgages/30-year-mortgage-rates/ gives 30-year fixed rate history for the most recent 3 months. The data is updated every week.
