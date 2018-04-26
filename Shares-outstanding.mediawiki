@@ -1,7 +1,15 @@
-Shares outstanding data is available at 
-Source 1
-<nowiki>https://ycharts.com/companies/<TICKER>/shares_outstanding</nowiki> . For example, https://ycharts.com/companies/COST/shares_outstanding
+Sources of shares outstanding data
 
-Source 2
-<nowiki>https://www.nasdaq.com/symbol/<TICKER>/stock-report</nowiki> . For example
+==== nasdaq ====
+<nowiki>https://www.nasdaq.com/symbol/<TICKER>/stock-report</nowiki> .
+
+For example
 https://www.nasdaq.com/symbol/uis/stock-report
+
+==== ycharts ====
+Note:- Not working asof 2018-04-26. Requires a subscription. 
+
+<nowiki>https://ycharts.com/companies/<TICKER>/shares_outstanding</nowiki> .
+
+For example, https://ycharts.com/companies/COST/shares_outstanding
+
