@@ -14,6 +14,7 @@
 * [[sp500 constituents]]
 * [[End of day pricing data]]
 
+* [[Bloomberg]]
 
 * [[Company names]]
 
