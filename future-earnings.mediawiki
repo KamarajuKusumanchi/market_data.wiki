@@ -1,4 +1,13 @@
-==== Sample links ====
-* Earnings forecast of GE - http://www.nasdaq.com/symbol/ge/earnings-forecast <br>
+=== Sources ===
+==== Zacks ====
+Sample link for RICK - https://www.zacks.com/stock/quote/RICK/detailed-estimates
+
+For other companies, replace the symbol name accordingly.
+
+The webpage contains earnings forecast for next quarter, next year, and next 5 years. It also gives the number of estimates used to come up with these forecasts.
+
+==== Nasdaq ====
+Sample link of earnings forecast of GE - http://www.nasdaq.com/symbol/ge/earnings-forecast
+
 The page shows both yearly and quarterly earnings forecasts.<br>
 For other companies, replace the symbol name accordingly.
