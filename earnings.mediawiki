@@ -1,3 +1,5 @@
+==== [[ Future Earnings| future earnings]] ====
+
 ==== Realized earnings ====
 * Trailing twelve months earnings of AAPL
 https://ycharts.com/companies/AAPL/eps_ttm
@@ -14,4 +16,3 @@ Sample link: https://eresearch.fidelity.com/eresearch/conferenceCalls.jhtml?tab=
 
 provides data on consensus estimated eps on companies scheduled to announce earnings on 4/25/2018.
 
-==== [[ Future Earnings| future earnings]] ====
