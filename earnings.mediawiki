@@ -1,7 +1,7 @@
 __TOC__
 
 ==== [[ Future Earnings| future earnings]] ====
-
+==== [[ future-earnings#Earnings_calendar | earnings calendar]] ====
 ==== Realized earnings ====
 * Trailing twelve months earnings of AAPL
 https://ycharts.com/companies/AAPL/eps_ttm
@@ -9,12 +9,4 @@ https://ycharts.com/companies/AAPL/eps_ttm
 * Quarterly earnings of AAPL
 https://ycharts.com/companies/AAPL/eps
 
-==== Earnings calendar ====
-Sample link: https://www.nasdaq.com/earnings/earnings-calendar.aspx?date=2018-Apr-23
-
-contains data on when the next earnings will be reported, consensus eps forecast, number of estimates, last year's eps.
-
-Sample link: https://eresearch.fidelity.com/eresearch/conferenceCalls.jhtml?tab=earnings&begindate=4/25/2018
-
-provides data on consensus estimated eps on companies scheduled to announce earnings on 4/25/2018.
 
