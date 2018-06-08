@@ -23,6 +23,6 @@
 
 * [[Mortgage rates]]
 
-* [[API]]
+* [[data via REST API]]
 
 * [[notes]]
