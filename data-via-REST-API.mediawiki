@@ -1,5 +1,5 @@
 ==== Sources ====
-* [[#Alpha Vantage|Alpha Vantage]]
+* Alpha Vantage
 * google, yahoo, stooq - may be deprecated in the future
 * IEX - not many symbols
 
