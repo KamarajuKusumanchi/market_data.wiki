@@ -7,4 +7,4 @@
 Sample link - https://www.alphavantage.co/query?function=TIME_SERIES_INTRADAY&symbol=MSFT&interval=1min&apikey=demo
 
 ==== Websites ====
-* http://www.financial-hacker.com/bye-yahoo-and-thank-you-for-the-fish/ - discuss various alternatives to Google and Yahoo.
+* http://www.financial-hacker.com/bye-yahoo-and-thank-you-for-the-fish/ - gives various alternatives to Google and Yahoo.
