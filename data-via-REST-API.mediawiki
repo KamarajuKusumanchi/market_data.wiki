@@ -1,0 +1,7 @@
+==== Sources ====
+* [[#Alpha Vantage]]
+* google, yahoo, stooq - may be deprecated in the future
+* IEX - not many symbols
+
+==== Alpha Vantage ====
+Sample link - https://www.alphavantage.co/query?function=TIME_SERIES_INTRADAY&symbol=MSFT&interval=1min&apikey=demo
