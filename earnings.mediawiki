@@ -9,6 +9,9 @@ https://ycharts.com/companies/AAPL/eps_ttm
 * Quarterly earnings of AAPL
 https://ycharts.com/companies/AAPL/eps
 
+==== Past earnings reported dates ====
+https://www.nasdaq.com/earnings/report/lnn - shows fiscal quarter end, date reported, eps, consensus eps forecast, % surprise
+
 ==== Reconciliation of EPS from different sources ====
 asof | 2018-06-27
 
