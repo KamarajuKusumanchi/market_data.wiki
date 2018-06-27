@@ -9,4 +9,25 @@ https://ycharts.com/companies/AAPL/eps_ttm
 * Quarterly earnings of AAPL
 https://ycharts.com/companies/AAPL/eps
 
+==== Reconciliation of EPS from different sources ====
+asof | 2018-06-27
 
+LPN is scheduled to report their earnings on 2018-06-28.
+
+https://ycharts.com/companies/LNN/eps shows the following
+ 2018-02-28  0.16
+ 2017-11-30  0.30
+ 2017-08-31  0.59
+ 2017-05-31  1.02
+https://www.zacks.com/stock/quote/LNN/detailed-estimates -> "Surprise - Reported Earnings History" at the bottom shows
+ Quarter ending  Reported
+  2/2018         0.56
+ 11/2017         0.30
+  8/2017         0.59
+  5/2017         1.02
+Why is there a difference between Ycharts and Zacks for 2/2018?
+
+https://www.bloomberg.com/quote/LNN:US -> Key Statistics
+ EPS  2.47
+
+Bloomberg's eps value (2.47) matches with Zacks when you add the eps of the last four quarters (=0.56 + 0.30 + 0.59 + 1.02).
