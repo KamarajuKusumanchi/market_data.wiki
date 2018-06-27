@@ -31,3 +31,13 @@ https://www.bloomberg.com/quote/LNN:US -> Key Statistics
  EPS  2.47
 
 Bloomberg's eps value (2.47) matches with Zacks when you add the eps of the last four quarters (=0.56 + 0.30 + 0.59 + 1.02).
+
+For actual earnings report dates, see https://www.nasdaq.com/earnings/report/lnn
+ Fiscal       Date        EPS
+ Quarter End  Reported
+ Feb2018      03/29/2018  0.56
+ Nov2017      12/21/2017  0.3
+ Aug2017      10/12/2017  0.59
+ May2017      06/29/2017  1.02
+
+Note that Nasdaq eps numbers match with Zacks'.
