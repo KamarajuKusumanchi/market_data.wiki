@@ -25,4 +25,16 @@ http://markets.businessinsider.com/index/market-movers/s&p_500
 ----
 
 ----
+asof | 2018-07-11
+
+Irvine Company is a real estate group. It owns nearly 50 shopping centers
+across California with locations in Irvine, La Jolla, Newport Beach, Redwood
+City, San Jose, Santa Clara and Sunnyvale.
+
+Vigilant Solutions is a private surveillance tech company. It sells automated
+license plate recognition (ALPR) equipment to law enforcement and government
+agencies.
+----
+
+----
 ----
