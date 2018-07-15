@@ -25,4 +25,15 @@ http://markets.businessinsider.com/index/market-movers/s&p_500
 ----
 
 ----
+asof | 2018-07-15
+
+Top 10 US companies in Retail Ecommerce
+
+Amazon, ebay, apple, walmart, home depot, best buy, QVC group, macy's, costco,
+wayfair
+
+source: https://techcrunch.com/2018/07/13/amazons-share-of-the-us-e-commerce-market-is-now-49-or-5-of-all-retail-spend/
+----
+
+----
 ----
