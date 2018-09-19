@@ -44,3 +44,38 @@ For actual earnings report dates, see https://www.nasdaq.com/earnings/report/lnn
  May2017      06/29/2017  1.02
 
 Note that Nasdaq eps numbers match with Zacks'.
+
+==== data model ====
+The following might be a good data model for storing quarterly and yearly earnings
+
+Quartely data:
+<ul><pre>
+ticker, quarter_end_date, revenue, gross_profit, net_income, diluted_eps
+</pre></ul>
+
+Yearly data:
+<ul><pre>
+ticker, year_end_date, revenue, gross_profit, net_income, diluted_eps
+</pre></ul>
+
+Reasoning:
+
+In https://www.copart.com/content/us/en/press-releases/copart-reports-fourth-quarter-fy18-earnings, the earnings are announced as follows:
+
+<pre>
+For the three months ended July 31, 2018, revenue, gross profit, and net
+income were $449.2 million, $188.4 million, and $109.7 million,
+respectively. These represent an increase in revenue of $70.6 million, or
+18.7%; an increase in gross profit of $21.0 million, or 12.5%; and an
+increase in net income of $39.4 million, or 56.0%, respectively, from the
+same quarter last year. Fully diluted earnings per share for the three
+months were $0.45 compared to $0.30 last year, an increase of 50.0%.
+
+For the year ended July 31, 2018, revenue, gross profit, and net income
+were $1.8 billion, $762.4 million, and $417.9 million, respectively. These
+represent an increase in revenue of $357.7 million, or 24.7%; an increase
+in gross profit of $130.3 million, or 20.6%; and an increase in net income
+of $23.6 million, or 6.0%, respectively, from the same period last year.
+Fully diluted earnings per share for the year ended July 31, 2018 were
+$1.73 compared to $1.66 last year, an increase of 4.2%.
+</pre>
