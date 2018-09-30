@@ -16,3 +16,16 @@ This will dump data in a csv file.
 
 Can we use this to get EOD data or is it just for real-time data?
 <ul>https://github.com/hongtaocai/googlefinance</ul>
+
+==== To be explored ====
+* alpha vantage
+** their website - https://www.alphavantage.co/
+** their api documentation - https://www.alphavantage.co/documentation/
+** faq - https://www.alphavantage.co/support/
+** information on premium api key - https://www.alphavantage.co/premium/
+
+* NSE
+** sample link - https://www.nseindia.com/products/content/equities/equities/equities.htm
+** Questions I have
+*** Do they offer any free data or do you have to pay for everything?
+*** Is this only for Indian equities? or do they have data for other markets?
