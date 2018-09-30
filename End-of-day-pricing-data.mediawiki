@@ -23,6 +23,7 @@ Can we use this to get EOD data or is it just for real-time data?
 ** their api documentation - https://www.alphavantage.co/documentation/
 ** faq - https://www.alphavantage.co/support/
 ** information on premium api key - https://www.alphavantage.co/premium/
+** There is also https://github.com/RomelTorres/alpha_vantage which provides a python wrapper for Alpha Vantage API. What are the advantages of using this instead of getting data directly from API?
 
 * NSE
 ** sample link - https://www.nseindia.com/products/content/equities/equities/equities.htm
