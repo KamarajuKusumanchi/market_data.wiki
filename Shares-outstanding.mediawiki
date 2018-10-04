@@ -16,7 +16,7 @@ For example, https://ycharts.com/companies/COST/shares_outstanding
 
 === individual companies ===
 ==== Unisys ====
-Steps used to get shares outstanding data for 2Q18
+Steps used to get shares outstanding data for 2Q18 for UIS
 
 <pre>
 https://www.unisys.com/investor-relations/financials-filings/quarterly-financials
