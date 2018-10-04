@@ -23,7 +23,7 @@ They contain basic shares outstanding for one day in a year. The statements are 
 For example the proxy report for 2018, https://www.app5.unisys.com/investors/proxy/2018_unisys_proxy.pdf, shows that the company has 50,639,210 shares outstanding as of 2018-02-26.
 
 * [https://www.unisys.com/investor-relations/financials-filings/quarterly-financials Quarterly financials]
-They contain shares outstanding used to compute per share analytics on a quarterly basis. The reports show both basic and diluted shares outstanding. The reports are filed quarterly.
+They contain shares outstanding used by the company to compute per share analytics on a quarterly basis. The reports show both basic and diluted shares outstanding. The reports are filed quarterly.
 
 For example, to get shares outstanding data for 2Q18 for UIS
 
