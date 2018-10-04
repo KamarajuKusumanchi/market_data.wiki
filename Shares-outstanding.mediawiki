@@ -35,4 +35,4 @@ https://www.unisys.com/investor-relations/financials-filings/quarterly-financial
     The values are in thousands.
 </pre>
 
-This shows that UIS has 50,986,000 basic shares outstanding and 51,398,000 diluted shares outstanding over that quarter
+which shows that UIS has 50,986,000 basic shares outstanding and 51,398,000 diluted shares outstanding over that quarter
