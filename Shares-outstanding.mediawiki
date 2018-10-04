@@ -22,7 +22,8 @@ Steps used to get shares outstanding data for 2Q18
 https://www.unisys.com/investor-relations/financials-filings/quarterly-financials
  -> "Press Release" PDF for 2Q18 - http://www.unisys.com/common/investors/financial/2018/07319606.pdf
  -> search for "Basic" to go to the consolidated statements of income page
- -> at the bottom they report two types of shares outstanding - basic and diluted. The values are in thousands.
+ -> at the bottom they report two types of shares outstanding - basic and diluted.
+    The values are in thousands.
 </pre>
 
 For example, for 2Q18, basic shares outstanding are 50,986,000 and diluted shares outstanding are 51,398,000.
