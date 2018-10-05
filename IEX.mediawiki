@@ -1,0 +1,2 @@
+==== useful links ====
+* API - https://iextrading.com/developer/docs/#getting-started
