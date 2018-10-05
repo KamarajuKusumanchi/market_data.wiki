@@ -15,7 +15,15 @@ Sample response:
 {"UIS":{"stats":{"symbol":"UIS","sharesOutstanding":51013181}},"AAPL":{"stats":{"symbol":"AAPL","sharesOutstanding":4829926000}}}
 
 To get data frame out of it:
-https://github.com/KamarajuKusumanchi/market_data_processor/blob/master/shares_outstanding.py
+$ echo "uis,aapl,fb,cprt" | python shares_outstanding.py
+date,symbol,sharesOutstanding
+20181005,AAPL,4829926000
+20181005,CPRT,233916190
+20181005,FB,2887218664
+20181005,UIS,51013181
+
+where shares_outstanding.py is https://github.com/KamarajuKusumanchi/market_data_processor/blob/master/shares_outstanding.py
+
 
 ==== nasdaq ====
 <nowiki>https://www.nasdaq.com/symbol/<TICKER>/stock-report</nowiki> .
