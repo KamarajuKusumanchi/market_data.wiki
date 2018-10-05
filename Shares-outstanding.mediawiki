@@ -6,7 +6,8 @@ Sample link:<br>
 https://api.iextrading.com/1.0/stock/market/batch?symbols=uis,aapl&types=stats&filter=sharesOutstanding
 
 Sample response:<br>
- {"UIS":{"stats":{"sharesOutstanding":51013181}},"AAPL":{"stats":{"sharesOutstanding":4829926000}}}
+ {"UIS":{"stats":{"sharesOutstanding":51013181}},
+  "AAPL":{"stats":{"sharesOutstanding":4829926000}}}
 
 Sample link:<br>
 https://api.iextrading.com/1.0/stock/market/batch?symbols=uis,aapl&types=stats&filter=symbol,sharesOutstanding
