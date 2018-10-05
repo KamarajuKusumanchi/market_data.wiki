@@ -2,25 +2,28 @@ Sources of shares outstanding data
 
 === generic data sources ===
 ==== IEX ====
-Sample link:
+Sample link:<br>
 https://api.iextrading.com/1.0/stock/market/batch?symbols=uis,aapl&types=stats&filter=sharesOutstanding
 
-Sample response:
-{"UIS":{"stats":{"sharesOutstanding":51013181}},"AAPL":{"stats":{"sharesOutstanding":4829926000}}}
+Sample response:<br>
+ {"UIS":{"stats":{"sharesOutstanding":51013181}},"AAPL":{"stats":{"sharesOutstanding":4829926000}}}
 
-Sample link:
+Sample link:<br>
 https://api.iextrading.com/1.0/stock/market/batch?symbols=uis,aapl&types=stats&filter=symbol,sharesOutstanding
 
 Sample response:
-{"UIS":{"stats":{"symbol":"UIS","sharesOutstanding":51013181}},"AAPL":{"stats":{"symbol":"AAPL","sharesOutstanding":4829926000}}}
+ {"UIS":{"stats":{"symbol":"UIS","sharesOutstanding":51013181}},
+  "AAPL":{"stats":{"symbol":"AAPL","sharesOutstanding":4829926000}}}
 
 To get data frame out of it:
+<ul><pre>
 $ echo "uis,aapl,fb,cprt" | python shares_outstanding.py
 date,symbol,sharesOutstanding
 20181005,AAPL,4829926000
 20181005,CPRT,233916190
 20181005,FB,2887218664
 20181005,UIS,51013181
+</pre></ul>
 
 where shares_outstanding.py is https://github.com/KamarajuKusumanchi/market_data_processor/blob/master/shares_outstanding.py
 
