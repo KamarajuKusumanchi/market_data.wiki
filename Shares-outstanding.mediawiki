@@ -1,6 +1,22 @@
 Sources of shares outstanding data
 
 === generic data sources ===
+==== IEX ====
+Sample link:
+https://api.iextrading.com/1.0/stock/market/batch?symbols=uis,aapl&types=stats&filter=sharesOutstanding
+
+Sample response:
+{"UIS":{"stats":{"sharesOutstanding":51013181}},"AAPL":{"stats":{"sharesOutstanding":4829926000}}}
+
+Sample link:
+https://api.iextrading.com/1.0/stock/market/batch?symbols=uis,aapl&types=stats&filter=symbol,sharesOutstanding
+
+Sample response:
+{"UIS":{"stats":{"symbol":"UIS","sharesOutstanding":51013181}},"AAPL":{"stats":{"symbol":"AAPL","sharesOutstanding":4829926000}}}
+
+To get data frame out of it:
+https://github.com/KamarajuKusumanchi/market_data_processor/blob/master/shares_outstanding.py
+
 ==== nasdaq ====
 <nowiki>https://www.nasdaq.com/symbol/<TICKER>/stock-report</nowiki> .
 
