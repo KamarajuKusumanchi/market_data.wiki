@@ -1,0 +1,10 @@
+==== IEX ====
+Sample link
+For 1 stock
+* https://api.iextrading.com/1.0/tops/last?symbols=spy
+
+For multiple stocks
+* https://api.iextrading.com/1.0/tops/last?symbols=spy,amzn
+
+For stocks with special symbols
+* https://api.iextrading.com/1.0/tops/last?symbols=SPY,fb,AIG%2b
