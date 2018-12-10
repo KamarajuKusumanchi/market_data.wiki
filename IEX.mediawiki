@@ -1,5 +1,7 @@
 ==== useful links ====
-* API - https://iextrading.com/developer/docs/#getting-started
+API related
+* https://iextrading.com/developer/docs/#getting-started
+* https://iextrading.com/developer/docs/#batch-requests
 
 ==== sample api links ====
 * https://api.iextrading.com/1.0/stock/UIS/stats
