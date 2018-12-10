@@ -1,0 +1,2 @@
+==== Expense ratios ====
+Expense ratios of some popular funds - https://github.com/KamarajuKusumanchi/market_data/blob/master/funds/expense_ratio.csv
