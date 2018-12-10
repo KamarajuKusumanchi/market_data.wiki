@@ -9,5 +9,5 @@
 
 ==== sample api links for news ====
 * https://api.iextrading.com/1.0/stock/COST/news
-* https://api.iextrading.com/1.0/stock/COST/batch?types=quote,new,chart&range=1m&last=1
+* https://api.iextrading.com/1.0/stock/aapl/batch?types=quote,news,chart&range=1m&last=10
 * https://api.iextrading.com/1.0/stock/market/batch?symbols=aapl,fb&types=quote,news,chart&range=1m&last=5
