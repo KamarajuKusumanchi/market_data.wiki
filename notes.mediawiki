@@ -38,5 +38,11 @@ source: https://techcrunch.com/2018/07/13/amazons-share-of-the-us-e-commerce-mar
 ----
 
 ----
+ftp://ftp.nasdaqtrader.com/SymbolDirectory/otherlisted.txt
+ftp://ftp.nasdaqtrader.com/SymbolDirectory/nasdaqlisted.txt
+ftp://ftp.nasdaqtrader.com/SymbolDirectory/nasdaqtraded.txt
+----
+
+----
 ----
 
