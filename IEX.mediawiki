@@ -3,6 +3,10 @@ API related
 * https://iextrading.com/developer/docs/#getting-started
 * https://iextrading.com/developer/docs/#batch-requests
 
+==== Get last price ====
+* https://api.iextrading.com/1.0/stock/COST/quote
+* https://api.iextrading.com/1.0/stock/market/batch?symbols=cost,aapl&types=quote
+
 ==== sample api links ====
 * https://api.iextrading.com/1.0/stock/UIS/stats
 * https://api.iextrading.com/1.0/stock/market/batch?symbols=uis,aapl&types=stats
