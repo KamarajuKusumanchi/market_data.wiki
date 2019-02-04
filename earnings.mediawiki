@@ -79,3 +79,10 @@ of $23.6 million, or 6.0%, respectively, from the same period last year.
 Fully diluted earnings per share for the year ended July 31, 2018 were
 $1.73 compared to $1.66 last year, an increase of 4.2%.
 </pre>
+
+==== earnings releases ====
+* For Google
+
+https://abd.xyz/investor 
+
+For example: Q4 2018 earnings release is https://abc.xyz/investor/static/pdf/2018Q4_alphabet_earnings_release.pdf?cache=adc3b38
