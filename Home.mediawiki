@@ -28,5 +28,7 @@
 * [[data via REST API]]
 
 * [[notes]]
+* [[thoughts]]
+
 * [[IEX]]
 * [[Funds]]
