@@ -1,0 +1,30 @@
+==== Organizing Revenue data ====
+In https://en.wikipedia.org/wiki/The_Coca-Cola_Company#Revenue_and_sales there is a table with the following columns
+
+{| class="wikitable float-left" style="text-align: right;"
+!Year
+!Revenue<br />in mil. USD$
+!Net income<br />in mil. USD$
+!Price per Share<br />in USD$
+!Employees
+|-
+|2015
+|44,294
+|7,351
+|37.29
+|123,200
+|-
+|2016
+|41,863
+|6,527
+|40.63
+|100,300
+|-
+|2017
+|35,410
+|1,248
+|42.80
+|61,800
+|}
+
+which looks pretty neat. Should you organize revenue data in this format?
