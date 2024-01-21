@@ -1,3 +1,5 @@
+Todo:- Migrate pages in this wiki to https://github.com/KamarajuKusumanchi/market_data_notes
+
 * [[last price]]
 
 * [[Shares outstanding]]
